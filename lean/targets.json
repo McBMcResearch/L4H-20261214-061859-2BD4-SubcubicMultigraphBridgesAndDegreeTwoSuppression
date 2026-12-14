@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0403c82315b5f8be7439dddcb33e1ccad05279e7e91b9a461157a1a7ca52a35b",
-      "source": {
-        "revision": "b7ebc967e234a6c0c821132618fdb1ea782ad0c9",
-        "path": "README.md",
-        "sha256": "2f240d6520acc1e5bff668f60a120b2c438a2de9c32bc1edb0ea4ab217984538",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 4, Lemma 2.3",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "In a connected loopless subcubic multigraph of order at least three, having no bridge is equivalent to two-vertex connectivity. If it has no bridge and is not a cycle, suppressing its degree-two vertices gives a connected loopless cubic multigraph with no bridge.",
@@ -36,7 +23,44 @@
           "title": "次三正则多重图的桥与二度顶点压缩",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "In a connected loopless subcubic multigraph of order at least three, having no bridge is equivalent to two-vertex connectivity. If it has no bridge and is not a cycle, suppressing its degree-two vertices gives a connected loopless cubic multigraph with no bridge.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in lemma 2.3.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules. The Lean model gives distinct identities to parallel edges.",
+          "reviewer": "site-review-uZOK-zseWxUlUlAjbXc2y1iVBXUc1djYJf-5v-LgQQI",
+          "scope": "Page 4, Lemma 2.3",
+          "source_statement": "if and only if"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "b25260860edbb8e9195fdb0394cea26ed6dceb6ef2d41ffac127bffae6e3ef24",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d6994840cf09f528ea23b4e41a232959604f7d20f76fb980b2ce5607fbe3bb4"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-b7ebc967e234a6c0c821132618fdb1ea782ad0c9",
+        "reviewer": "site-review-uZOK-zseWxUlUlAjbXc2y1iVBXUc1djYJf-5v-LgQQI",
+        "source_sha256": "2f240d6520acc1e5bff668f60a120b2c438a2de9c32bc1edb0ea4ab217984538",
+        "target_digest": "0403c82315b5f8be7439dddcb33e1ccad05279e7e91b9a461157a1a7ca52a35b"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 4, Lemma 2.3",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "b7ebc967e234a6c0c821132618fdb1ea782ad0c9",
+        "sha256": "2f240d6520acc1e5bff668f60a120b2c438a2de9c32bc1edb0ea4ab217984538"
+      },
+      "state": "ready",
+      "target_digest": "0403c82315b5f8be7439dddcb33e1ccad05279e7e91b9a461157a1a7ca52a35b"
     }
   }
 }
