@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A triangle is loopless, bridgeless and two-vertex-connected. The suppression conclusion excludes the cycle case while the equivalence still applies.",
+      "clause": "source-claim",
+      "conclusion": "Two-vertex connectivity is equivalent to bridgelessness. If the graph is not a cycle, suppression yields a connected bridgeless loopless cubic multigraph.",
+      "definitions": "Distinct edge identities preserve parallel edges. Looplessness excludes identical endpoints and the retained simple adjacency is used only for vertex connectivity.",
+      "dependencies": "The route certificate partitions the retained edge identities into paths between degree-three vertices with internal degree two.",
+      "hypotheses": "The input is loopless and connected with maximum degree at most three. The Chinese input statement now uses 无自环 for the same hypothesis.",
+      "nonvacuity": "The complete graph on four vertices is already cubic, loopless and bridgeless and satisfies the hypotheses of both conclusions.",
+      "quantifiers": "The claim applies to every finite connected loopless multigraph of order at least three with all degrees at most three.",
+      "scope_and_credit": "This is Chu and Fujita’s Lemma 2.3. The repaired Chinese wording preserves graphs containing ordinary cycles, in agreement with the source and Lean.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d6994840cf09f528ea23b4e41a232959604f7d20f76fb980b2ce5607fbe3bb4",
+  "repository": "lean4human/L4H-20261214-061859-2BD4-SubcubicMultigraphBridgesAndDegreeTwoSuppression",
+  "reviewer_operation": "site-review-uZOK-zseWxUlUlAjbXc2y1iVBXUc1djYJf-5v-LgQQI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The claim applies to every finite connected loopless multigraph of order at least three with all degrees at most three. Distinct edge identities preserve parallel edges. Looplessness excludes identical endpoints and the retained simple adjacency is used only for vertex connectivity. The input is loopless and connected with maximum degree at most three. The Chinese input statement now uses 无自环 for the same hypothesis. Two-vertex connectivity is equivalent to bridgelessness. If the graph is not a cycle, suppression yields a connected bridgeless loopless cubic multigraph. A triangle is loopless, bridgeless and two-vertex-connected. The suppression conclusion excludes the cycle case while the equivalence still applies. The complete graph on four vertices is already cubic, loopless and bridgeless and satisfies the hypotheses of both conclusions.",
+  "source_digest": "2f240d6520acc1e5bff668f60a120b2c438a2de9c32bc1edb0ea4ab217984538",
+  "target_id": "proposition"
+}
